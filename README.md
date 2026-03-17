@@ -6,7 +6,7 @@ Find the key factors that increase video views and engagement on YouTube.
 
 ## Project Steps
 
-1. **Data Collection** (YouTube API, Kaggle)
+1. **Data Collection** (Kaggle (Youtube API))
 2. **Data Cleaning** (duplicates, null values)
 3. **Exploration** (categories, tags, views analysis)
 4. **Feature Creation** (engagement rate)
